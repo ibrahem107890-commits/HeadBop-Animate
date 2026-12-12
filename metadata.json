@@ -1,0 +1,6 @@
+{
+  "name": "Headbop Studio",
+  "description": "Chroma-key green-screen headbop animation studio with custom background removal, combat stances, dynamic FX, audio beat sync, Gemini AI director, and video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

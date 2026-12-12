@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Headbop Studio</string>
+    <string name="cd_play_pause">Play or pause animation</string>
+    <string name="cd_hide_controls">Hide studio controls</string>
+    <string name="cd_restore_controls">Show studio controls</string>
+    <string name="cd_toggle_panel">Expand or collapse control panel</string>
+    <string name="cd_mute_audio">Mute or unmute audio track</string>
+    <string name="cd_remove_audio">Remove uploaded music track</string>
+    <string name="cd_close_modal">Close preview modal</string>
+    <string name="cd_custom_preview">Custom subject preview</string>
+</resources>
